@@ -16,7 +16,7 @@
   <a href="https://github.com/theworker02/Knot.js"><img src="https://img.shields.io/github/v/release/theworker02/Knot.js" alt="GitHub release"></a>
   <a href="https://theworker02.github.io/Knot.js/"><img src="https://img.shields.io/badge/website-GitHub%20Pages-5ec8e8" alt="Website"></a>
   <a href="https://github.com/theworker02/Knot.js/actions/workflows/ci.yml"><img src="https://github.com/theworker02/Knot.js/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-0B1F33) (`knot`)   | [0.3.1](https://www.npmjs.com/package/@magnexis/knotjs)       | `npm install -g @magnexis/knotjs`    |
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B1F33) (`knot`)   | [0.3.1](https://www.npmjs.com/package/@magnexis/knotjs)       | `npm install -g @magnexis/knotjs`    |
 | [Core API](https://www.npmjs.com/package/@magnexis/knot.js-core) | [0.3.0](https://www.npmjs.com/package/@magnexis/knot.js-core) | `npm install @magnexis/knot.js-core` |
 
 ```bash
@@ -508,7 +508,7 @@ Do not assume prefetch is always faster than lazy. Compare modes on your machine
 
 ## Status and roadmap
 
-Knot is **0.3**, experimental, source-available proprietary. There is no 1.0 claim until compatibility is evidenced, not hoped for.
+Knot is **0.3**, experimental, MIT-licensed. There is no 1.0 claim until compatibility is evidenced, not hoped for.
 
 **Now (0.3):** content-addressed store; npm resolution + integrity; parent-aware lazy / prefetch / offline / frozen execution on Node.js; `package.json` imports and `workspace:` members; lock digest plus optional developer Ed25519 signatures; provenance attestation verification (DSSE + subject; publisher identity only with a trusted root); live npm corpus; eject and migrate; an honest compatibility matrix.
 
@@ -552,13 +552,13 @@ Integrity failures, store poisoning, archive path traversal, script-policy bypas
 
 ## License
 
-**Source-available proprietary** Ã¢â‚¬â€ evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
